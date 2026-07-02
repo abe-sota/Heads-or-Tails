@@ -8,7 +8,7 @@ int main() {
     int heads_count = 0;
     int tails_count = 0;
 
-    srand(time(NULL));  // 乱数の初期化
+    srand(time(NULL));  // 乱数の初期化 
 
     for (int i = 1; i <= 3; i++) {
         int r = rand() % 2;  // 0 or 1 を生成
