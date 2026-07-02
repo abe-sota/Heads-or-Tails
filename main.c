@@ -3,15 +3,22 @@
 #include <time.h>
 
 int main() {
+    char name[50];
+
+    printf("Who are you?\n> ");
+    scanf("%49s", name);
+
+    printf("Hello, %s!\n", name);
+
     printf("Tossing a coin...\n");
 
     int heads_count = 0;
     int tails_count = 0;
 
-    srand(time(NULL));  // 乱数の初期化 
+    srand(time(NULL));
 
     for (int i = 1; i <= 3; i++) {
-        int r = rand() % 2;  // 0 or 1 を生成
+        int r = rand() % 2;
         if (r == 0) {
             printf("Round %d: Heads\n", i);
             heads_count++;
