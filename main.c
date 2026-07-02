@@ -3,6 +3,13 @@
 #include <time.h>
 
 int main() {
+    char name[50];
+
+    printf("Who are you?\n> ");
+    scanf("%49s", name);
+
+    printf("Hello, %s!\n", name);
+
     printf("Tossing a coin...\n");
 
     int heads_count = 0;
